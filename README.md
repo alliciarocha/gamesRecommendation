@@ -54,8 +54,7 @@ RETURN distinct rec.title AS recommendation LIMIT 20
 
 _(Lógica: Ache o jogo 'The Witcher 3' (g). Ache todos os usuários (u) que jogaram (g). A partir desses usuários, ache quais outros jogos (rec) eles também jogaram.)_
 
-> 📷 **[SUBSTITUA POR SUA IMAGEM]**
-> Vá no Neo4j Browser da sua instância Aura, rode a query acima e tire um print do resultado visual, mostrando os nós dos usuários ligados ao The Witcher 3 e aos jogos recomendados.
+![Evidência Visual](img/results.jpg)
 
 ## 5. Dificuldades Encontradas (Troubleshooting)
 
